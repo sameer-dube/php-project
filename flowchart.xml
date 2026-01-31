@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Flowchart - Vehicle Rental Management" id="vehicle-rental-flowchart">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Start -->
+        <mxCell id="2" value="Start" style="ellipse;whiteSpace=wrap;strokeColor=#000000;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Login/Register -->
+        <mxCell id="3" value="Login / Register" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="270" y="100" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Vehicle Category -->
+        <mxCell id="4" value="Select Vehicle Category (Car/Bike)" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffe6cc;" vertex="1" parent="1">
+          <mxGeometry x="220" y="180" width="260" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Search Availability -->
+        <mxCell id="5" value="Search Available Vehicles" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="250" y="260" width="200" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Decision: Vehicle Available -->
+        <mxCell id="6" value="Vehicle Available?" style="rhombus;whiteSpace=wrap;strokeColor=#000000;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="280" y="340" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- No Vehicle -->
+        <mxCell id="7" value="Display 'No Vehicle Available'" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="60" y="350" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- End from No Vehicle -->
+        <mxCell id="8" value="End" style="ellipse;whiteSpace=wrap;strokeColor=#000000;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="90" y="430" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Select Vehicle -->
+        <mxCell id="9" value="Select Vehicle & Duration" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#cce5ff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="440" width="200" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Confirm Booking -->
+        <mxCell id="10" value="Confirm Booking" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="280" y="520" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Payment -->
+        <mxCell id="11" value="Make Payment" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffe6cc;" vertex="1" parent="1">
+          <mxGeometry x="280" y="600" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Decision: Payment Success -->
+        <mxCell id="12" value="Payment Successful?" style="rhombus;whiteSpace=wrap;strokeColor=#000000;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="280" y="680" width="160" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Cancel Booking -->
+        <mxCell id="13" value="Cancel Booking" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="80" y="690" width="140" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- End from Cancel -->
+        <mxCell id="14" value="End" style="ellipse;whiteSpace=wrap;strokeColor=#000000;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="100" y="760" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Booking Confirmed -->
+        <mxCell id="15" value="Booking Confirmed & Receipt Generated" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#cce5ff;" vertex="1" parent="1">
+          <mxGeometry x="270" y="770" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Vehicle Handover -->
+        <mxCell id="16" value="Vehicle Handover" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="850" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Return Vehicle -->
+        <mxCell id="17" value="Return Vehicle" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffe6cc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="930" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Update Records -->
+        <mxCell id="18" value="Update Records & Generate Invoice" style="shape=rectangle;whiteSpace=wrap;strokeColor=#000000;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="260" y="1010" width="240" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Final End -->
+        <mxCell id="19" value="End" style="ellipse;whiteSpace=wrap;strokeColor=#000000;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1090" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="20" edge="1" parent="1" source="2" target="3"/>
+        <mxCell id="21" edge="1" parent="1" source="3" target="4"/>
+        <mxCell id="22" edge="1" parent="1" source="4" target="5"/>
+        <mxCell id="23" edge="1" parent="1" source="5" target="6"/>
+        <mxCell id="24" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" edge="1" parent="1" source="7" target="8"/>
+        <mxCell id="26" edge="1" parent="1" source="6" target="9"/>
+        <mxCell id="27" edge="1" parent="1" source="9" target="10"/>
+        <mxCell id="28" edge="1" parent="1" source="10" target="11"/>
+        <mxCell id="29" edge="1" parent="1" source="11" target="12"/>
+        <mxCell id="30" edge="1" parent="1" source="12" target="13"/>
+        <mxCell id="31" edge="1" parent="1" source="13" target="14"/>
+        <mxCell id="32" edge="1" parent="1" source="12" target="15"/>
+        <mxCell id="33" edge="1" parent="1" source="15" target="16"/>
+        <mxCell id="34" edge="1" parent="1" source="16" target="17"/>
+        <mxCell id="35" edge="1" parent="1" source="17" target="18"/>
+        <mxCell id="36" edge="1" parent="1" source="18" target="19"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

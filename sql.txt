@@ -1,0 +1,30 @@
+CREATE TABLE vehicles (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    type VARCHAR(50) NOT NULL,       -- e.g. Car, Bike, SUV
+    rent DECIMAL(10,2) NOT NULL,     -- price per day
+    image VARCHAR(255) DEFAULT NULL  -- optional vehicle image
+);
+CREATE TABLE bookings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    customer_name VARCHAR(100) NOT NULL,
+    contact VARCHAR(20) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    vehicle VARCHAR(100) NOT NULL,    -- vehicle name
+    days INT NOT NULL,
+    total_amount DECIMAL(10,2) NOT NULL,
+    pickup_date DATE NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE admin (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL   -- store hashed password
+);
+INSERT INTO admin (username, password) 
+VALUES ('admin', MD5('admin123'));
+INSERT INTO vehicles (name, type, rent, image) VALUES
+('Honda City', 'Car', 1500, 'honda.jpg'),
+('Royal Enfield Classic 350', 'Bike', 700, 'bullet.jpg'),
+('Toyota Innova', 'SUV', 2500, 'innova.jpg'),
+('Activa 6G', 'Scooter', 400, 'activa.jpg');

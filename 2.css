@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f0f0f0;
+  }
+  
+  .slider {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+  
+  .slides {
+    display: flex;
+    width: 100%;
+    animation: slide 16s infinite;
+  }
+  
+  .slides img {
+    width: 100%;
+    height: auto;
+  }
+  
+  @keyframes slide {
+    0%   { margin-left: 0%; }
+    25%  { margin-left: -100%; }
+    50%  { margin-left: -200%; }
+    75%  { margin-left: -300%; }
+    100% { margin-left: 0%; }
+  }
+  

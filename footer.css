@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+#site-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.footer-hidden {
+  transform: translateY(100%);
+}

@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  
+}
+
+header {
+  position: sticky;
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+ 
+.buton{
+  color: white;
+  text-align: right;
+}
+.slider {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+  
+  .slides {
+    display: flex;
+    width: 100%;
+    animation: slide 16s infinite;
+  }
+  
+  .slides img {
+    width: 100%;
+    height: auto;
+  }
+  
+  @keyframes slide {
+    0%   { margin-left: 0%; }
+    25%  { margin-left: -100%; }
+    50%  { margin-left: -200%; }
+    75%  { margin-left: -300%; }
+    100% { margin-left: 0%; }
+  }
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  text-align: left;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 50px;
+  text-align: center;
+ /* background: #eee;*/
+}
+
+.btn {
+  background-color: #007BFF;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
